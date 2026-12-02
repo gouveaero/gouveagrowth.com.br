@@ -344,3 +344,7 @@ ul, ol { list-style: none; }
 .founder-contact a { color: var(--accent2); font-weight: 600; }
 .section-alt .security-card { background: linear-gradient(180deg, rgba(91, 140, 255, 0.08), transparent); }
 @media (max-width: 860px) { .stats { grid-template-columns: 1fr; } .steps-3 { grid-template-columns: 1fr; } }
+
+.waitlist-form .hp { position: absolute; left: -9999px; height: 0; width: 0; overflow: hidden; }
+.form-hint.ok { color: var(--accent2); }
+.form-hint.error { color: #fca5a5; }

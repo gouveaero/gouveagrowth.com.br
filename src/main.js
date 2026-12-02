@@ -50,23 +50,11 @@ if (!reduce) {
   })
 }
 
-// Lista de espera: sem backend, abre o e-mail com a mensagem pronta.
+// Lista de espera: POST no webhook do n8n. Se falhar, abre o e-mail.
+const WEBHOOK = 'https://n8n.gabrielgouvea.com.br/webhook/lista-espera-gouvea-growth'
 const form = document.getElementById('waitlist-form')
 const hint = document.getElementById('form-hint')
-form?.addEventListener('submit', (ev) => {
-  ev.preventDefault()
-  const data = new FormData(form)
-  const nome = String(data.get('nome') || '').trim()
-  const email = String(data.get('email') || '').trim()
-  const tipo = String(data.get('tipo') || '')
-  if (!nome || !/^\S+@\S+\.\S+$/.test(email)) {
-    hint.textContent = 'Preencha o nome e um e-mail válido para continuar.'
-    hint.classList.add('error')
-    return
-  }
-  hint.classList.remove('error')
-  hint.textContent = 'Abrindo o seu aplicativo de e-mail. Se nada abrir, escreva para gabriel@gouveagrowth.com.br.'
-  window.ggTrack?.('Lead')
+const mailtoFallback = (nome, email, tipo) => {
   const body = [
     'Quero entrar na lista de espera da Gouvea Growth.',
     '',
@@ -74,6 +62,46 @@ form?.addEventListener('submit', (ev) => {
     `E-mail: ${email}`,
     `Tipo de escritório: ${tipo}`,
   ].join('\n')
-  const url = `mailto:gabriel@gouveagrowth.com.br?subject=${encodeURIComponent('Lista de espera: Gouvea Growth')}&body=${encodeURIComponent(body)}`
-  window.location.href = url
+  window.location.href = `mailto:gabriel@gouveagrowth.com.br?subject=${encodeURIComponent('Lista de espera: Gouvea Growth')}&body=${encodeURIComponent(body)}`
+}
+form?.addEventListener('submit', async (ev) => {
+  ev.preventDefault()
+  const data = new FormData(form)
+  const nome = String(data.get('nome') || '').trim()
+  const email = String(data.get('email') || '').trim()
+  const tipo = String(data.get('tipo') || '')
+  const website = String(data.get('website') || '').trim()
+  if (!nome || !/^\S+@\S+\.\S+$/.test(email)) {
+    hint.textContent = 'Preencha o nome e um e-mail válido para continuar.'
+    hint.classList.add('error')
+    hint.classList.remove('ok')
+    return
+  }
+  hint.classList.remove('error', 'ok')
+  hint.textContent = 'Enviando…'
+  const btn = form.querySelector('button[type="submit"]')
+  if (btn) btn.disabled = true
+  window.ggTrack?.('Lead')
+  try {
+    const res = await fetch(WEBHOOK, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+      body: JSON.stringify({ nome, email, tipo, website }),
+    })
+    let payload = null
+    try { payload = await res.json() } catch (e) { payload = null }
+    if (res.ok && payload && payload.ok) {
+      hint.textContent = 'Recebemos o seu cadastro. Avisamos quando houver novidade.'
+      hint.classList.add('ok')
+      form.reset()
+      return
+    }
+    throw new Error((payload && payload.error) || 'falha')
+  } catch (e) {
+    hint.textContent = 'Não foi possível registrar agora. Abrimos o seu e-mail como alternativa, ou escreva para gabriel@gouveagrowth.com.br.'
+    hint.classList.add('error')
+    mailtoFallback(nome, email, tipo)
+  } finally {
+    if (btn) btn.disabled = false
+  }
 })

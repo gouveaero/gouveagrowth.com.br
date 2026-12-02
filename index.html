@@ -469,8 +469,12 @@
             <option value="Outro">Outro</option>
           </select>
         </label>
+        <label class="hp" aria-hidden="true">
+          <span>Website</span>
+          <input type="text" name="website" tabindex="-1" autocomplete="off" />
+        </label>
         <button type="submit" class="btn btn-primary btn-lg">Entrar na lista de espera</button>
-        <p class="form-hint" id="form-hint">Ao enviar, abrimos o seu aplicativo de e-mail com a mensagem pronta para gabriel@gouveagrowth.com.br.</p>
+        <p class="form-hint" id="form-hint" role="status" aria-live="polite">Os dados vão para a lista de espera. O e-mail gabriel@gouveagrowth.com.br continua disponível se preferir escrever direto.</p>
       </form>
       <p class="waitlist-mail">Prefere escrever direto? <a href="mailto:gabriel@gouveagrowth.com.br">gabriel@gouveagrowth.com.br</a></p>
     </div>
