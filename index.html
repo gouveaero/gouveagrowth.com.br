@@ -3,18 +3,19 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Gouvea Growth — Consultoria 1:1 em Marketing e IA</title>
-  <meta name="description" content="Consultoria 1:1 em tráfego pago, IA aplicada e mentoria em marketing. Crescimento previsível com método e acompanhamento direto de Gabriel Gouvea." />
-  <meta property="og:title" content="Gouvea Growth — Consultoria 1:1 em Marketing e IA" />
-  <meta property="og:description" content="Tráfego pago, IA aplicada e mentoria em marketing com acompanhamento direto." />
+  <title>Gouvea Growth | Plataforma de IA para escritórios de advocacia e contabilidade</title>
+  <meta name="description" content="A Gouvea Growth está construindo uma plataforma de inteligência artificial que automatiza o trabalho repetitivo de escritórios de advocacia e de contabilidade no Brasil, com revisão do profissional em cada etapa." />
+  <meta property="og:title" content="Gouvea Growth | Plataforma de IA para escritórios de advocacia e contabilidade" />
+  <meta property="og:description" content="Plataforma de IA em desenvolvimento para automatizar documentos, minutas e acompanhamento de clientes em escritórios no Brasil." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://gouveagrowth.com.br" />
+  <meta name="theme-color" content="#0b1020" />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/src/style.css" />
-  <script src="/gg-tracking.js?v=1" defer data-rules='{"#contact .contact-ctas a": "Contact"}'></script>
+  <script src="/gg-tracking.js?v=1" defer data-rules='{"#espera .waitlist-mail a": "Contact"}'></script>
 </head>
 <body>
 
@@ -22,166 +23,326 @@
   <nav id="nav">
     <div class="nav-inner">
       <a href="#" class="nav-logo" aria-label="Gouvea Growth">
-        <span class="nav-logo-name">Gouvea</span><span class="nav-logo-accent">Growth</span>
+        <span class="logo-mark" aria-hidden="true">G</span>
+        <span class="nav-logo-name">Gouvea<span class="nav-logo-accent">Growth</span></span>
       </a>
       <ul class="nav-links">
-        <li><a href="#services">Serviços</a></li>
-        <li><a href="#how">Como funciona</a></li>
-        <li><a href="#about">Sobre</a></li>
-        <li><a href="#contact">Contato</a></li>
+        <li><a href="#plataforma">Plataforma</a></li>
+        <li><a href="#como">Como funciona</a></li>
+        <li><a href="#verticais">Para quem</a></li>
+        <li><a href="#seguranca">Segurança e LGPD</a></li>
+        <li><a href="#sobre">Sobre</a></li>
       </ul>
-      <a href="#contact" class="btn btn-primary nav-cta">Falar com Gabriel</a>
+      <a href="#espera" class="btn btn-primary nav-cta">Entrar na lista de espera</a>
       <button class="nav-mobile-toggle" aria-label="Menu" id="mobile-toggle">
         <span></span><span></span><span></span>
       </button>
     </div>
     <div class="nav-mobile-menu" id="mobile-menu">
-      <a href="#services">Serviços</a>
-      <a href="#how">Como funciona</a>
-      <a href="#about">Sobre</a>
-      <a href="#contact">Contato</a>
-      <a href="#contact" class="btn btn-primary">Falar com Gabriel</a>
+      <a href="#plataforma">Plataforma</a>
+      <a href="#como">Como funciona</a>
+      <a href="#verticais">Para quem</a>
+      <a href="#seguranca">Segurança e LGPD</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#espera" class="btn btn-primary">Entrar na lista de espera</a>
     </div>
   </nav>
 
   <!-- HERO -->
-  <section id="hero">
-    <div class="hero-inner">
-      <p class="hero-pre">Consultoria 1:1 · Gabriel Gouvea</p>
-      <h1 class="hero-title">
-        <span class="line">Crescimento</span>
-        <span class="line">previsível.</span>
-      </h1>
-      <p class="hero-sub">
-        Tráfego pago, IA e mentoria com método de engenheiro.
+  <header id="hero">
+    <div class="hero-glow" aria-hidden="true"></div>
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <p class="hero-pill"><span class="dot"></span> Plataforma em desenvolvimento · Brasil</p>
+        <h1 class="hero-title">IA que cuida do trabalho repetitivo do seu escritório.</h1>
+        <p class="hero-sub">
+          A Gouvea Growth está construindo uma plataforma de inteligência artificial para escritórios de advocacia e de contabilidade. Ela recebe documentos, prepara primeiras versões e organiza o acompanhamento dos clientes. O profissional revisa e decide.
+        </p>
+        <div class="hero-ctas">
+          <a href="#espera" class="btn btn-primary btn-lg">Entrar na lista de espera</a>
+          <a href="#plataforma" class="btn btn-ghost btn-lg">Ver a plataforma</a>
+        </div>
+        <p class="hero-note">Advocacia e contabilidade primeiro. Clínicas odontológicas e médicas em seguida.</p>
+      </div>
+
+      <figure class="hero-visual">
+        <div class="mock" aria-hidden="true">
+          <div class="mock-bar">
+            <span></span><span></span><span></span>
+            <em>Gouvea Growth</em>
+          </div>
+          <div class="mock-body">
+            <div class="mock-side">
+              <div class="mock-side-item active">Entrada</div>
+              <div class="mock-side-item">Classificação</div>
+              <div class="mock-side-item">Minutas</div>
+              <div class="mock-side-item">Clientes</div>
+              <div class="mock-side-item">Revisão</div>
+            </div>
+            <div class="mock-main">
+              <div class="mock-title">Entrada de documentos</div>
+              <div class="mock-row">
+                <span class="mock-file"></span>
+                <span class="mock-name">Contrato de serviços.pdf</span>
+                <span class="chip chip-blue">Contrato</span>
+              </div>
+              <div class="mock-row">
+                <span class="mock-file"></span>
+                <span class="mock-name">Procuração.pdf</span>
+                <span class="chip chip-violet">Procuração</span>
+              </div>
+              <div class="mock-row">
+                <span class="mock-file"></span>
+                <span class="mock-name">Nota fiscal.xml</span>
+                <span class="chip chip-teal">Documento fiscal</span>
+              </div>
+              <div class="mock-row">
+                <span class="mock-file"></span>
+                <span class="mock-name">Comprovante.jpg</span>
+                <span class="chip chip-gray">Comprovante</span>
+              </div>
+            </div>
+            <div class="mock-draft">
+              <div class="mock-title">Rascunho</div>
+              <div class="skel w90"></div>
+              <div class="skel w100"></div>
+              <div class="skel w75"></div>
+              <div class="skel w95"></div>
+              <div class="skel w60"></div>
+              <div class="mock-review">
+                <span class="chip chip-amber">Aguardando revisão</span>
+                <span class="mock-btn">Revisar e aprovar</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <figcaption>Ilustração da interface em desenvolvimento. Os arquivos e os dados mostrados são fictícios.</figcaption>
+      </figure>
+    </div>
+  </header>
+
+  <!-- PROBLEMA -->
+  <section id="problema" class="section">
+    <div class="container narrow">
+      <span class="section-tag">O problema</span>
+      <h2 class="section-title">Escritórios gastam tempo demais no que se repete.</h2>
+      <p class="lead">
+        Escritórios de advocacia e de contabilidade pequenos e médios no Brasil dedicam boa parte do dia a tarefas operacionais: receber e classificar documentos, preparar primeiras versões, cobrar clientes e mover arquivos entre sistemas.
       </p>
-      <div class="hero-ctas">
-        <a href="#contact" class="btn btn-primary btn-lg">Falar com Gabriel →</a>
-        <a href="#services" class="btn btn-ghost btn-lg">Ver serviços</a>
+      <div class="problem-grid">
+        <div class="problem-card">
+          <h3>Fluxos fragmentados</h3>
+          <p>Cada etapa vive em uma ferramenta diferente, entre e-mail, mensagens, pastas e planilhas.</p>
+        </div>
+        <div class="problem-card">
+          <h3>Pouca padronização</h3>
+          <p>O mesmo tipo de tarefa é feito de formas diferentes, o que dificulta conferir e auditar o que foi feito.</p>
+        </div>
+        <div class="problem-card">
+          <h3>Crescer exige contratar</h3>
+          <p>Mais clientes e mais documentos significam mais gente fazendo trabalho manual.</p>
+        </div>
       </div>
-    </div>
-    <div class="hero-scroll-hint">
-      <span>scroll</span>
-      <div class="scroll-line"></div>
     </div>
   </section>
 
-  <!-- SERVICES -->
-  <section id="services">
+  <!-- PLATAFORMA / MODULOS -->
+  <section id="plataforma" class="section section-alt">
     <div class="container">
-      <span class="section-tag">O que ofereço</span>
-      <h2 class="section-title">Três frentes.<br /><span class="accent">Um método.</span></h2>
-      <div class="services-grid">
+      <span class="section-tag">A plataforma</span>
+      <h2 class="section-title">Uma plataforma vertical de IA, feita para escritórios.</h2>
+      <p class="lead">
+        A plataforma trabalha sobre os documentos e os processos que o escritório já tem. Ela automatiza o que se repete e deixa o julgamento profissional com a equipe. É vendida como software, não como projeto sob medida.
+      </p>
+      <p class="stage-line"><span class="chip chip-amber">Em desenvolvimento</span> Os módulos abaixo descrevem o que estamos projetando e construindo. Nenhum deles está disponível ao público ainda.</p>
 
-        <div class="service-card">
-          <div class="service-num">01</div>
-          <div class="service-icon">
-            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
-          </div>
-          <h3>Tráfego Pago</h3>
-          <p>Estratégia e gestão de mídia paga em Meta, Google, TikTok e LinkedIn. Funis que convertem, orçamento que trabalha.</p>
-          <ul class="service-list">
-            <li>Diagnóstico de conta e funil</li>
-            <li>Estrutura de campanhas e criativos</li>
-            <li>Otimização com relatórios semanais</li>
-          </ul>
-        </div>
-
-        <div class="service-card featured">
-          <div class="service-num">02</div>
-          <div class="service-badge">Mais procurado</div>
-          <div class="service-icon">
-            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.22 4.22l2.12 2.12M17.66 17.66l2.12 2.12M2 12h3M19 12h3M4.22 19.78l2.12-2.12M17.66 6.34l2.12-2.12"/></svg>
-          </div>
-          <h3>IA Aplicada ao Marketing</h3>
-          <p>Automações, agentes de IA e sistemas inteligentes que multiplicam a capacidade do seu negócio. Do prompt à integração end-to-end.</p>
-          <ul class="service-list">
-            <li>Mapeamento de processos automatizáveis</li>
-            <li>Agentes e fluxos com N8N / Make</li>
-            <li>Integração com CRM, ads e conteúdo</li>
-          </ul>
-        </div>
-
-        <div class="service-card">
-          <div class="service-num">03</div>
-          <div class="service-icon">
-            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-          </div>
-          <h3>Mentoria em Marketing</h3>
-          <p>Acompanhamento 1:1 para empreendedores que querem dominar marketing digital com mentalidade analítica.</p>
-          <ul class="service-list">
-            <li>Sessões semanais com plano de ação</li>
-            <li>Revisão de estratégia e execução</li>
-            <li>Acesso direto via canal privado</li>
-          </ul>
-        </div>
-
+      <div class="modules">
+        <article class="module">
+          <div class="module-icon"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h4"/></svg></div>
+          <h3>Entrada e classificação de documentos</h3>
+          <p>Recebe os arquivos do cliente, identifica o tipo de cada um e encaminha para a pasta e a pessoa certas.</p>
+        </article>
+        <article class="module">
+          <div class="module-icon"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h10M4 18h7"/><circle cx="18" cy="16" r="3"/><path d="m20.2 18.2 1.8 1.8"/></svg></div>
+          <h3>Extração de informações</h3>
+          <p>Lê os documentos e separa os dados que importam, para que ninguém precise digitar de novo.</p>
+        </article>
+        <article class="module">
+          <div class="module-icon"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg></div>
+          <h3>Primeiras versões e minutas</h3>
+          <p>Prepara um rascunho a partir dos documentos e dos modelos do escritório. O profissional revisa, ajusta e aprova.</p>
+        </article>
+        <article class="module">
+          <div class="module-icon"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></div>
+          <h3>Consulta ao acervo do escritório</h3>
+          <p>Permite perguntar em linguagem natural e encontrar respostas nos documentos do próprio escritório.</p>
+        </article>
+        <article class="module">
+          <div class="module-icon"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
+          <h3>Acompanhamento de clientes</h3>
+          <p>Cobra documentos pendentes e avisa o cliente sobre o andamento, com mensagens preparadas para o escritório aprovar.</p>
+        </article>
+        <article class="module">
+          <div class="module-icon"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="18" cy="18" r="3"/><path d="M9 6h5a4 4 0 0 1 4 4v5"/></svg></div>
+          <h3>Encaminhamentos internos</h3>
+          <p>Passa cada tarefa para a pessoa certa da equipe e registra o que foi feito, sem depender de recado solto.</p>
+        </article>
       </div>
     </div>
   </section>
 
-  <!-- HOW IT WORKS -->
-  <section id="how">
+  <!-- COMO FUNCIONA -->
+  <section id="como" class="section">
     <div class="container">
-      <span class="section-tag">Processo</span>
-      <h2 class="section-title">Como funciona<br /><span class="accent">a consultoria.</span></h2>
-      <div class="steps-grid">
-        <div class="step">
-          <div class="step-num">01</div>
-          <h3>Diagnóstico</h3>
-          <p>Análise do seu negócio, canais e gargalos. Entendemos onde você está e onde quer chegar — sem achismos.</p>
-        </div>
-        <div class="step">
-          <div class="step-num">02</div>
-          <h3>Estratégia</h3>
-          <p>Plano de ação com metas claras, prioridades definidas e métricas de acompanhamento reais.</p>
-        </div>
-        <div class="step">
-          <div class="step-num">03</div>
-          <h3>Execução</h3>
-          <p>Acompanhamento direto semana a semana. Ajustes em tempo real. Você nunca executa sozinho.</p>
-        </div>
-      </div>
+      <span class="section-tag">Como funciona</span>
+      <h2 class="section-title">Do mapeamento à aprovação, em quatro passos.</h2>
+      <ol class="steps">
+        <li class="step">
+          <span class="step-num">1</span>
+          <h3>Mapeamos os fluxos</h3>
+          <p>Entendemos como o escritório recebe, trata e entrega o trabalho, e quais etapas se repetem.</p>
+        </li>
+        <li class="step">
+          <span class="step-num">2</span>
+          <h3>Conectamos o que já existe</h3>
+          <p>A plataforma trabalha sobre os documentos e os processos do escritório, sem exigir que tudo seja refeito.</p>
+        </li>
+        <li class="step">
+          <span class="step-num">3</span>
+          <h3>A IA faz o repetível</h3>
+          <p>Classifica, extrai, prepara rascunhos e organiza os acompanhamentos.</p>
+        </li>
+        <li class="step">
+          <span class="step-num">4</span>
+          <h3>O profissional decide</h3>
+          <p>Nada importante segue sem a revisão de quem assina. A decisão final é sempre humana.</p>
+        </li>
+      </ol>
     </div>
   </section>
 
-  <!-- ABOUT -->
-  <section id="about">
+  <!-- VERTICAIS -->
+  <section id="verticais" class="section section-alt">
     <div class="container">
-      <div class="about-text-only">
-        <span class="section-tag">Quem é Gabriel</span>
-        <h2 class="section-title">Engenheiro aeroespacial<br /><span class="accent">que foi pro marketing.</span></h2>
-        <div class="about-columns">
-          <p>Comecei no marketing digital em 2022, ainda na faculdade de Engenharia Aeroespacial na UFMG. Descobri que a mentalidade de engenheiro — sistemas, dados, precisão — funciona em qualquer domínio.</p>
-          <p>Co-fundador da Exos Marketing, onde gerenciei mais de R$3 milhões em mídia paga. Campeão da Latin American Space Challenge 2023 com recordes de precisão. Fundador da Vhoe.co, com 140K seguidores construídos via IA.</p>
+      <span class="section-tag">Para quem</span>
+      <h2 class="section-title">Começamos por advocacia e contabilidade.</h2>
+      <div class="verticals">
+        <article class="vertical">
+          <span class="chip chip-blue">Foco atual</span>
+          <h3>Escritórios de advocacia</h3>
+          <ul>
+            <li>Recebimento e organização dos documentos do cliente</li>
+            <li>Primeiras versões de peças e minutas para revisão</li>
+            <li>Acompanhamento de clientes e de pendências</li>
+          </ul>
+        </article>
+        <article class="vertical">
+          <span class="chip chip-blue">Foco atual</span>
+          <h3>Escritórios de contabilidade</h3>
+          <ul>
+            <li>Recebimento e classificação de documentos e arquivos fiscais</li>
+            <li>Cobrança de documentos pendentes dos clientes</li>
+            <li>Movimentação de arquivos entre sistemas</li>
+          </ul>
+        </article>
+        <article class="vertical vertical-next">
+          <span class="chip chip-gray">Fase seguinte</span>
+          <h3>Clínicas odontológicas e médicas</h3>
+          <ul>
+            <li>A mesma plataforma, adaptada a esse público em uma fase posterior</li>
+            <li>Só começa depois que os requisitos de privacidade para dados de saúde estiverem definidos</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEGURANCA E LGPD -->
+  <section id="seguranca" class="section">
+    <div class="container">
+      <span class="section-tag">Segurança e LGPD</span>
+      <h2 class="section-title">Privacidade é requisito de projeto, não detalhe.</h2>
+      <div class="security">
+        <div class="security-card">
+          <h3>Humano no controle</h3>
+          <p>A IA prepara, o profissional revisa e aprova. A plataforma não toma a decisão final por ninguém.</p>
         </div>
-        <p class="about-quote">"A física não mente. Os dados também não."</p>
-        <div class="about-links">
-          <a href="https://gabrielgouvea.com.br" target="_blank" rel="noopener" class="btn btn-outline">Ver site pessoal →</a>
-          <a href="https://linkedin.com/in/gabriel-aero" target="_blank" rel="noopener" class="btn btn-ghost">LinkedIn</a>
+        <div class="security-card">
+          <h3>Dados do escritório, sob regras claras</h3>
+          <p>Antes de qualquer piloto, combinamos com o escritório quais dados entram, para qual finalidade e em que condições, de acordo com a LGPD (Lei 13.709/2018).</p>
+        </div>
+        <div class="security-card">
+          <h3>Sem promessa de selo</h3>
+          <p>A plataforma está em desenvolvimento e ainda não tem certificação de segurança. Não apresentamos selos que não temos.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- CONTACT -->
-  <section id="contact">
-    <div class="container contact-inner">
-      <span class="section-tag center">Vamos conversar</span>
-      <h2 class="section-title center">Pronto para<br /><span class="accent">crescer com método?</span></h2>
-      <p class="contact-sub">Manda uma mensagem. Responderei em até 24h.</p>
-      <div class="contact-ctas">
-        <a href="mailto:gabriel@gouveagrowth.com.br" class="btn btn-primary btn-lg">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
-          Enviar e-mail
-        </a>
-        <a href="https://instagram.com/gouveaero" target="_blank" rel="noopener" class="btn btn-ghost btn-lg">
-          Instagram
-        </a>
-        <a href="https://linkedin.com/in/gabriel-aero" target="_blank" rel="noopener" class="btn btn-ghost btn-lg">
-          LinkedIn
-        </a>
+  <!-- SOBRE -->
+  <section id="sobre" class="section section-alt">
+    <div class="container about">
+      <div class="about-text">
+        <span class="section-tag">Sobre</span>
+        <h2 class="section-title">Uma empresa de produto, em fase inicial.</h2>
+        <p class="lead">
+          A Gouvea Growth é uma empresa brasileira, com CNPJ, financiada com recursos próprios (bootstrap). Está no começo: a plataforma está sendo projetada e construída, e ainda não tem receita de produto.
+        </p>
+        <p>
+          O trabalho feito junto a escritórios de serviços profissionais serve para entender e validar os fluxos que o produto vai padronizar. O objetivo é um software reutilizável para esse mercado, não um serviço sob medida.
+        </p>
+        <p>
+          O caminho até os escritórios passa por uma audiência própria de contadores, advogados e outros profissionais, que acompanha o conteúdo de IA aplicada do fundador.
+        </p>
+        <dl class="stage">
+          <div><dt>Fase</dt><dd>Pré-seed, validação inicial</dd></div>
+          <div><dt>Financiamento</dt><dd>Bootstrap</dd></div>
+          <div><dt>Mercado</dt><dd>Brasil</dd></div>
+        </dl>
       </div>
+      <aside class="founder">
+        <img src="/images/gabriel-photo.jpg" alt="Gabriel Gouvêa, fundador da Gouvea Growth" width="160" height="160" />
+        <h3>Gabriel Gouvêa</h3>
+        <p class="founder-role">Fundador</p>
+        <p>Estudante de Engenharia Aeroespacial na UFMG. Constrói e publica sistemas e conteúdo de IA aplicada para públicos profissionais.</p>
+        <div class="founder-links">
+          <a href="https://www.linkedin.com/in/gabriel-aero" target="_blank" rel="noopener" class="btn btn-ghost">LinkedIn</a>
+          <a href="https://www.instagram.com/gab.gouvea" target="_blank" rel="noopener" class="btn btn-ghost">@gab.gouvea</a>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- LISTA DE ESPERA -->
+  <section id="espera" class="section">
+    <div class="container waitlist">
+      <span class="section-tag center">Lista de espera</span>
+      <h2 class="section-title center">Quer acompanhar o lançamento?</h2>
+      <p class="lead center">
+        Deixe seus dados. Vamos avisar quando houver novidade e podemos convidar escritórios para conversar sobre um programa piloto.
+      </p>
+      <form id="waitlist-form" class="waitlist-form" novalidate>
+        <label>
+          <span>Nome</span>
+          <input type="text" name="nome" autocomplete="name" required placeholder="Seu nome" />
+        </label>
+        <label>
+          <span>E-mail</span>
+          <input type="email" name="email" autocomplete="email" required placeholder="voce@escritorio.com.br" />
+        </label>
+        <label>
+          <span>Tipo de escritório</span>
+          <select name="tipo" required>
+            <option value="Advocacia">Advocacia</option>
+            <option value="Contabilidade">Contabilidade</option>
+            <option value="Clínica odontológica ou médica">Clínica odontológica ou médica</option>
+            <option value="Outro">Outro</option>
+          </select>
+        </label>
+        <button type="submit" class="btn btn-primary btn-lg">Entrar na lista de espera</button>
+        <p class="form-hint" id="form-hint">Ao enviar, abrimos o seu aplicativo de e-mail com a mensagem pronta para gabriel@gouveagrowth.com.br.</p>
+      </form>
+      <p class="waitlist-mail">Prefere escrever direto? <a href="mailto:gabriel@gouveagrowth.com.br">gabriel@gouveagrowth.com.br</a></p>
     </div>
   </section>
 
@@ -189,8 +350,8 @@
   <footer id="footer">
     <div class="container footer-inner">
       <span class="footer-logo">Gouvea<span class="accent">Growth</span></span>
-      <p class="footer-copy">© 2026 Gouvea Growth · Consultoria 1:1 em Marketing e IA</p>
-      <a href="https://gabrielgouvea.com.br" target="_blank" rel="noopener" class="footer-link">gabrielgouvea.com.br →</a>
+      <p class="footer-copy">© 2026 Gouvea Growth · Plataforma de IA para escritórios, em desenvolvimento · Brasil</p>
+      <a href="mailto:gabriel@gouveagrowth.com.br" class="footer-link">gabriel@gouveagrowth.com.br</a>
     </div>
   </footer>
 
