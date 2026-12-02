@@ -28,9 +28,10 @@
       </a>
       <ul class="nav-links">
         <li><a href="#plataforma">Plataforma</a></li>
-        <li><a href="#como">Como funciona</a></li>
-        <li><a href="#verticais">Para quem</a></li>
-        <li><a href="#seguranca">Segurança e LGPD</a></li>
+        <li><a href="#mercado">Mercado</a></li>
+        <li><a href="#roadmap">Roadmap</a></li>
+        <li><a href="#tecnologia">Tecnologia</a></li>
+        <li><a href="#seguranca">Segurança</a></li>
         <li><a href="#sobre">Sobre</a></li>
       </ul>
       <a href="#espera" class="btn btn-primary nav-cta">Entrar na lista de espera</a>
@@ -40,9 +41,10 @@
     </div>
     <div class="nav-mobile-menu" id="mobile-menu">
       <a href="#plataforma">Plataforma</a>
-      <a href="#como">Como funciona</a>
-      <a href="#verticais">Para quem</a>
-      <a href="#seguranca">Segurança e LGPD</a>
+      <a href="#mercado">Mercado</a>
+      <a href="#roadmap">Roadmap</a>
+      <a href="#tecnologia">Tecnologia</a>
+      <a href="#seguranca">Segurança</a>
       <a href="#sobre">Sobre</a>
       <a href="#espera" class="btn btn-primary">Entrar na lista de espera</a>
     </div>
@@ -62,7 +64,7 @@
           <a href="#espera" class="btn btn-primary btn-lg">Entrar na lista de espera</a>
           <a href="#plataforma" class="btn btn-ghost btn-lg">Ver a plataforma</a>
         </div>
-        <p class="hero-note">Advocacia e contabilidade primeiro. Clínicas odontológicas e médicas em seguida.</p>
+        <p class="hero-note">Advocacia e contabilidade primeiro. Clínicas odontológicas e médicas depois. Pré-seed, bootstrap, ainda sem receita de produto.</p>
       </div>
 
       <figure class="hero-visual">
@@ -125,24 +127,75 @@
   <section id="problema" class="section">
     <div class="container narrow">
       <span class="section-tag">O problema</span>
-      <h2 class="section-title">Escritórios gastam tempo demais no que se repete.</h2>
+      <h2 class="section-title">O trabalho do escritório ainda depende de processos manuais e fragmentados.</h2>
       <p class="lead">
-        Escritórios de advocacia e de contabilidade pequenos e médios no Brasil dedicam boa parte do dia a tarefas operacionais: receber e classificar documentos, preparar primeiras versões, cobrar clientes e mover arquivos entre sistemas.
+        Vale para escritórios de advocacia e de contabilidade pequenos e médios no Brasil.
       </p>
       <div class="problem-grid">
         <div class="problem-card">
-          <h3>Fluxos fragmentados</h3>
-          <p>Cada etapa vive em uma ferramenta diferente, entre e-mail, mensagens, pastas e planilhas.</p>
+          <h3>Documentos chegam em pedaços</h3>
+          <p>Recebimento, classificação e arquivamento ainda são feitos à mão, entre e-mail, chat e pastas compartilhadas.</p>
         </div>
         <div class="problem-card">
-          <h3>Pouca padronização</h3>
-          <p>O mesmo tipo de tarefa é feito de formas diferentes, o que dificulta conferir e auditar o que foi feito.</p>
+          <h3>Primeiras versões levam horas</h3>
+          <p>Atualizações para clientes, peças e encaminhamentos internos são reescritos do zero, em vez de reaproveitados como processo.</p>
         </div>
         <div class="problem-card">
-          <h3>Crescer exige contratar</h3>
-          <p>Mais clientes e mais documentos significam mais gente fazendo trabalho manual.</p>
+          <h3>Crescer significa contratar</h3>
+          <p>O trabalho é repetitivo e difícil de auditar. Escalar hoje costuma ser contratar mais gente, não melhorar o sistema.</p>
         </div>
       </div>
+    </div>
+  </section>
+
+  <!-- POR QUE AGORA -->
+  <section id="agora" class="section section-alt">
+    <div class="container">
+      <span class="section-tag">Por que agora</span>
+      <h2 class="section-title">A carga de trabalho já é alta, e o público já está chegando.</h2>
+      <div class="stats">
+        <div class="stat">
+          <div class="stat-num">40,9 milhões</div>
+          <h3>Casos novos na Justiça em 2025</h3>
+          <p>Pico histórico da série do CNJ, que começa em 2009.</p>
+        </div>
+        <div class="stat">
+          <div class="stat-num">75,5 milhões</div>
+          <h3>Casos pendentes</h3>
+          <p>Estoque de processos no fim de 2025, segundo o mesmo relatório.</p>
+        </div>
+        <div class="stat">
+          <div class="stat-num stat-text">Inbound</div>
+          <h3>O público já está aqui</h3>
+          <p>Contadores e advogados já chegam ao fundador pelo conteúdo de IA aplicada.</p>
+        </div>
+      </div>
+      <p class="source">Fonte: CNJ, <a href="https://www.cnj.jus.br/justica-em-numeros-2026-estoque-de-processos-cai-em-ano-de-maior-demanda-da-serie-historica/" target="_blank" rel="noopener">Justiça em Números 2026</a> (ano-base 2025), divulgação oficial de 25/06/2026. O terceiro painel não é estatística de mercado: descreve o canal de entrada do fundador.</p>
+    </div>
+  </section>
+
+  <!-- COMO FUNCIONA / SOLUCAO -->
+  <section id="como" class="section">
+    <div class="container">
+      <span class="section-tag">A solução</span>
+      <h2 class="section-title">Uma plataforma vertical de IA, com revisão humana.</h2>
+      <ol class="steps steps-3">
+        <li class="step">
+          <span class="step-num">1</span>
+          <h3>Mapear o escritório</h3>
+          <p>Entender como cada escritório trabalha de fato: recebimento, documentos, encaminhamentos e acompanhamento.</p>
+        </li>
+        <li class="step">
+          <span class="step-num">2</span>
+          <h3>Automatizar o repetível</h3>
+          <p>Recebimento e classificação de documentos, primeiras versões, lembretes e roteamento interno.</p>
+        </li>
+        <li class="step">
+          <span class="step-num">3</span>
+          <h3>Manter o julgamento humano</h3>
+          <p>O profissional revisa e assina. O produto não substitui o aconselhamento jurídico nem o contábil.</p>
+        </li>
+      </ol>
     </div>
   </section>
 
@@ -152,7 +205,7 @@
       <span class="section-tag">A plataforma</span>
       <h2 class="section-title">Uma plataforma vertical de IA, feita para escritórios.</h2>
       <p class="lead">
-        A plataforma trabalha sobre os documentos e os processos que o escritório já tem. Ela automatiza o que se repete e deixa o julgamento profissional com a equipe. É vendida como software, não como projeto sob medida.
+        A plataforma trabalha sobre os documentos e os processos que o escritório já tem. Ela automatiza o que se repete e deixa o julgamento profissional com a equipe. Será vendida como software, não como projeto sob medida.
       </p>
       <p class="stage-line"><span class="chip chip-amber">Em desenvolvimento</span> Os módulos abaixo descrevem o que estamos projetando e construindo. Nenhum deles está disponível ao público ainda.</p>
 
@@ -191,33 +244,86 @@
     </div>
   </section>
 
-  <!-- COMO FUNCIONA -->
-  <section id="como" class="section">
+  <!-- MERCADO -->
+  <section id="mercado" class="section">
     <div class="container">
-      <span class="section-tag">Como funciona</span>
-      <h2 class="section-title">Do mapeamento à aprovação, em quatro passos.</h2>
+      <span class="section-tag">Mercado</span>
+      <h2 class="section-title">Um mercado profissional grande, a partir de registros oficiais.</h2>
+      <div class="stats">
+        <div class="stat">
+          <div class="stat-num">1.515.577</div>
+          <h3>Advogados no Brasil</h3>
+          <p>Regulares e recadastrados, Conselho Federal da OAB, consulta de 02/12/2026.</p>
+        </div>
+        <div class="stat">
+          <div class="stat-num">539.186</div>
+          <h3>Profissionais da contabilidade</h3>
+          <p>Registros ativos em 31/12/2025: 404.572 contadores e 134.614 técnicos em contabilidade.</p>
+        </div>
+        <div class="stat">
+          <div class="stat-num">101.880</div>
+          <h3>Organizações contábeis</h3>
+          <p>Empresas contábeis ativas em 31/12/2025, no mesmo relatório do CFC.</p>
+        </div>
+      </div>
+      <p class="source">
+        Fontes: <a href="https://www.oab.org.br/institucionalconselhofederal/quadroAdvogados" target="_blank" rel="noopener">OAB Conselho Federal, Quadro da Advocacia</a>, consultado em 02/12/2026 (coluna de regulares e recadastrados, sem contar estagiários, suplementares e consultores estrangeiros);
+        <a href="https://cfc.org.br/wp-content/uploads/2026/09/relato_2025.pdf" target="_blank" rel="noopener">CFC, Relato Integrado 2025</a>, período encerrado em 31/12/2025.
+        Não apresentamos estimativa de mercado em dólar. Os números vêm de registros oficiais, não de pesquisas. A expansão para clínicas odontológicas e médicas ainda não foi dimensionada.
+      </p>
+    </div>
+  </section>
+
+  <!-- ROADMAP -->
+  <section id="roadmap" class="section section-alt">
+    <div class="container">
+      <span class="section-tag">Produto e roadmap</span>
+      <h2 class="section-title">Fase inicial: especificar o trabalho, depois transformá-lo em produto.</h2>
       <ol class="steps">
         <li class="step">
-          <span class="step-num">1</span>
-          <h3>Mapeamos os fluxos</h3>
-          <p>Entendemos como o escritório recebe, trata e entrega o trabalho, e quais etapas se repetem.</p>
+          <span class="step-num">01</span>
+          <h3>Descobrir</h3>
+          <p>Aprender os fluxos reais de escritórios de advocacia e de contabilidade. Esse trabalho existe para especificar o produto, não para virar serviço sob medida.</p>
         </li>
         <li class="step">
-          <span class="step-num">2</span>
-          <h3>Conectamos o que já existe</h3>
-          <p>A plataforma trabalha sobre os documentos e os processos do escritório, sem exigir que tudo seja refeito.</p>
+          <span class="step-num">02</span>
+          <h3>Construir o MVP</h3>
+          <p>Recebimento e classificação de documentos, primeiras versões, acompanhamento e encaminhamentos, com etapa de revisão do profissional.</p>
         </li>
         <li class="step">
-          <span class="step-num">3</span>
-          <h3>A IA faz o repetível</h3>
-          <p>Classifica, extrai, prepara rascunhos e organiza os acompanhamentos.</p>
+          <span class="step-num">03</span>
+          <h3>Lançar no Brasil</h3>
+          <p>Oferecer a plataforma como software para escritórios de contabilidade e de advocacia, começando pelo público que já acompanha a marca.</p>
         </li>
         <li class="step">
-          <span class="step-num">4</span>
-          <h3>O profissional decide</h3>
-          <p>Nada importante segue sem a revisão de quem assina. A decisão final é sempre humana.</p>
+          <span class="step-num">04</span>
+          <h3>Expandir depois</h3>
+          <p>Adaptar a mesma plataforma a clínicas odontológicas e médicas, depois que as primeiras verticais estiverem funcionando.</p>
         </li>
       </ol>
+      <p class="source">Estágio atual: a plataforma está sendo projetada e construída. Não há produto público nem receita de produto. O roadmap indica direção, não data de lançamento.</p>
+    </div>
+  </section>
+
+  <!-- MODELO DE NEGOCIO -->
+  <section id="modelo" class="section">
+    <div class="container">
+      <span class="section-tag">Modelo de negócio</span>
+      <h2 class="section-title">Software para escritórios, vendido por assinatura.</h2>
+      <div class="security">
+        <div class="security-card">
+          <h3>Quem paga</h3>
+          <p>Escritórios de advocacia e de contabilidade no Brasil. Clínicas são um mercado posterior, não a primeira venda.</p>
+        </div>
+        <div class="security-card">
+          <h3>Como é vendido</h3>
+          <p>Assinatura de software B2B. O preço será definido depois que o produto estiver especificado.</p>
+        </div>
+        <div class="security-card">
+          <h3>Onde estamos</h3>
+          <p>Pré-seed e bootstrap, ainda sem receita de produto. O trabalho de implementação inicial serve à descoberta, não é o modelo de longo prazo.</p>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -257,6 +363,29 @@
     </div>
   </section>
 
+  <!-- TECNOLOGIA -->
+  <section id="tecnologia" class="section section-alt">
+    <div class="container">
+      <span class="section-tag">Tecnologia</span>
+      <h2 class="section-title">Planejamos construir sobre GPUs NVIDIA. Ainda não chegamos lá.</h2>
+      <div class="security">
+        <div class="security-card">
+          <h3>Treinar e adaptar</h3>
+          <p>Ajustar modelos de domínio para documentos jurídicos e contábeis. Pretendemos avaliar a família NeMo para esse trabalho.</p>
+        </div>
+        <div class="security-card">
+          <h3>Servir em produção</h3>
+          <p>Rodar classificação, extração, busca com RAG e geração de rascunhos em GPUs NVIDIA na nuvem. Pretendemos avaliar NIM e TensorRT-LLM.</p>
+        </div>
+        <div class="security-card">
+          <h3>Preparar a equipe</h3>
+          <p>Usar cursos e workshops para escolher a pilha certa antes de o uso de GPU crescer.</p>
+        </div>
+      </div>
+      <p class="source">Esses fluxos ainda não rodam em produção em hardware NVIDIA. É intenção de uso, não uma implantação atual, e não há parceria com a NVIDIA.</p>
+    </div>
+  </section>
+
   <!-- SEGURANCA E LGPD -->
   <section id="seguranca" class="section">
     <div class="container">
@@ -286,7 +415,7 @@
         <span class="section-tag">Sobre</span>
         <h2 class="section-title">Uma empresa de produto, em fase inicial.</h2>
         <p class="lead">
-          A Gouvea Growth é uma empresa brasileira, com CNPJ, financiada com recursos próprios (bootstrap). Está no começo: a plataforma está sendo projetada e construída.
+          A Gouvea Growth é uma empresa brasileira, com CNPJ, financiada com recursos próprios (bootstrap). Está no começo: a plataforma está sendo projetada e construída, e ainda não tem receita de produto.
         </p>
         <p>
           O trabalho feito junto a escritórios de serviços profissionais serve para entender e validar os fluxos que o produto vai padronizar. O objetivo é um software reutilizável para esse mercado, não um serviço sob medida.
@@ -295,7 +424,7 @@
           O caminho até os escritórios passa por uma audiência própria de contadores, advogados e outros profissionais, que acompanha o conteúdo de IA aplicada do fundador.
         </p>
         <dl class="stage">
-          <div><dt>Fase</dt><dd>Pré-seed, validação inicial</dd></div>
+          <div><dt>Fase</dt><dd>Pré-seed, sem receita de produto</dd></div>
           <div><dt>Financiamento</dt><dd>Bootstrap</dd></div>
           <div><dt>Mercado</dt><dd>Brasil</dd></div>
         </dl>
@@ -304,7 +433,8 @@
         <img src="/images/gabriel-photo.jpg" alt="Gabriel Gouvêa, fundador da Gouvea Growth" width="160" height="160" />
         <h3>Gabriel Gouvêa</h3>
         <p class="founder-role">Fundador</p>
-        <p>Estudante de Engenharia Aeroespacial na UFMG. Constrói e publica sistemas e conteúdo de IA aplicada para públicos profissionais.</p>
+        <p>Estudante de Engenharia Aeroespacial na UFMG, em intercâmbio na HEG Genève (Suíça) até 09/02/2027. Constrói sistemas de IA aplicada e publica conteúdo de IA aplicada para públicos profissionais, como Engenheiro Estrategista Digital.</p>
+        <p class="founder-contact"><a href="mailto:gabriel@gouveagrowth.com.br">gabriel@gouveagrowth.com.br</a></p>
         <div class="founder-links">
           <a href="https://www.linkedin.com/in/gabriel-aero" target="_blank" rel="noopener" class="btn btn-ghost">LinkedIn</a>
           <a href="https://www.instagram.com/gab.gouvea" target="_blank" rel="noopener" class="btn btn-ghost">@gab.gouvea</a>

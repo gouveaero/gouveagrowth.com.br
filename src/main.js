@@ -30,7 +30,7 @@ if (!reduce) {
   gsap.from('.hero-visual', { opacity: 0, y: 30, duration: 0.9, ease: 'power3.out', delay: 0.35 })
 
   const groups = [
-    '.problem-card', '.module', '.step', '.vertical', '.security-card',
+    '.problem-card', '.module', '.step', '.stat', '.vertical', '.security-card',
     '.about-text > *', '.founder', '.waitlist > *', '.waitlist-form',
   ]
   groups.forEach((sel) => {
